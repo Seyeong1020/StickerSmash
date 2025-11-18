@@ -4,11 +4,11 @@ import { Stack } from "expo-router";
 이전 화면으로 돌아갈 수 있게 하는 네비게이션 컨테이너*/
 
 // 최상위 레이아웃 컴포넌트
+
 export default function RootLayout() {
   return (
     <Stack>
-      <Stack.Screen name="index" options={{title: 'Home'}} />
-      <Stack.Screen name="about" options={{title: 'About'}} />
+      <Stack.Screen name="(tabs)" options={{headerShown: false}} />
     </Stack>
   );
 }
